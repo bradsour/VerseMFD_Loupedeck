@@ -2,4 +2,3 @@ plugin/bin/
 plugin/obj/
 dist/
 *.lplug4
-profiles/*.lp5

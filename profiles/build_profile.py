@@ -16,7 +16,6 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parent
 MODULE_ROOT = ROOT.parent
-DIST_DIR = MODULE_ROOT / 'dist'
 CATALOG = json.loads((ROOT / 'catalog.json').read_text(encoding='utf-8-sig'))
 ACTIONS = {a[0]: a for a in CATALOG['actions']}
 VALUES = {v[0]: v for v in CATALOG['values']}
@@ -449,8 +448,7 @@ def build_device_profile(cfg):
 
     metadata = f'type: Profile5\nname: {package_id}\ndisplayName: {display_name}\nversion: {PROFILE_VERSION}\n'
     icon_path = MODULE_ROOT / 'plugin' / 'metadata' / 'Icon256x256.png'
-    DIST_DIR.mkdir(parents=True, exist_ok=True)
-    path = DIST_DIR / cfg['filename']
+    path = ROOT / cfg['filename']
     with zipfile.ZipFile(path, 'w', zipfile.ZIP_DEFLATED) as archive:
         archive.writestr('ApplicationInfo.json', json.dumps(application, ensure_ascii=False, indent=2))
         archive.writestr('ProfileInfo.json', json.dumps(profile, ensure_ascii=False, indent=2))

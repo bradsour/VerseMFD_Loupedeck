@@ -15,22 +15,22 @@ Live Star Citizen keys, dials, telemetry-driven state icons, and 14-state Auto F
 ## Installation
 
 This integration consists of two parts:
-- **VerseMFD Module** (100% open-source JS/JSON/SVG — installed via VerseMFD Marketplace)
-- **Loupedeck Companion Plugin & Device Profiles** (`VerseMFDLoupedeck.lplug4` and `.lp5` profiles — installed via the **Logi Marketplace** or [GitHub Releases](https://github.com/bradsour/VerseMFD_Loupedeck/releases))
+- **VerseMFD Module & Device Profiles** (100% open-source JS/JSON/SVG and `.lp5` JSON profiles — installed via VerseMFD Marketplace)
+- **Loupedeck Companion Plugin** (`VerseMFDLoupedeck.lplug4` — installed via the **Logi Marketplace** or [GitHub Releases](https://github.com/bradsour/VerseMFD_Loupedeck/releases))
 
 1. Install [VerseMFD](https://apps.microsoft.com/detail/9nm4m4d0r6m6) and launch it once.
-2. Add the **Loupedeck** module from VerseMFD's **Marketplace / Add-ons** tab (or copy `module.json`, `main.js`, `icons-bundle.json`, `auto-pages.json`, `icon.svg`, `LICENSE`, and `README.md` into your VerseMFD `modules\loupedeck` folder).
+2. Add the **Loupedeck** module from VerseMFD's **Marketplace / Add-ons** tab (or copy `module.json`, `main.js`, `icons-bundle.json`, `auto-pages.json`, `icon.svg`, `LICENSE`, `README.md`, and `profiles/` into your VerseMFD `modules\loupedeck` folder).
 3. Enable **Loupedeck** in VerseMFD's **Add-ons** tab and grant the requested `link`, `draw`, `telemetry`, `actions`, and `keys` permissions.
 4. Install the **VerseMFD** companion plugin from the **Logi Marketplace** inside Loupedeck / Logi Options+ (or download `VerseMFDLoupedeck.lplug4` from [GitHub Releases](https://github.com/bradsour/VerseMFD_Loupedeck/releases) and double-click it to install).
-5. **Import the profile for your device:** Download your device's `.lp5` profile from the **Logi Marketplace** (or [GitHub Releases](https://github.com/bradsour/VerseMFD_Loupedeck/releases)), import it in Loupedeck's profile menu, and assign it to Star Citizen:
+5. **Import the profile for your device:** Open the module folder, import the matching `.lp5` file from `profiles/` in Loupedeck's profile menu, and assign it to Star Citizen:
 
 | Device | Profile file | Layout | Auto Follow toggle |
 | --- | --- | --- | --- |
-| **Loupedeck CT** | `VerseMFD-StarCitizen-CT.lp5` | 4×3 touch, 6 dials (2 pages), 8 round + 12 square | Dial 2 push or Square 1 |
-| **Loupedeck Live** | `VerseMFD-StarCitizen-Live.lp5` | 4×3 touch, 6 dials (2 pages), 8 round | Dial 2 push |
-| **Razer Stream Controller** | `VerseMFD-StarCitizen-RazerSC.lp5` | 4×3 touch, 6 dials (2 pages), 8 round | Dial 2 push |
-| **Loupedeck Live S** | `VerseMFD-StarCitizen-LiveS.lp5` | 5×3 touch, 2 dials (4 pages), 4 round | Bottom dial push |
-| **Razer Stream Controller X** | `VerseMFD-StarCitizen-RazerSCX.lp5` | 5×3 LCD keys | Bottom-right key (slot 15) |
+| **Loupedeck CT** | `profiles/VerseMFD-StarCitizen-CT.lp5` | 4×3 touch, 6 dials (2 pages), 8 round + 12 square | Dial 2 push or Square 1 |
+| **Loupedeck Live** | `profiles/VerseMFD-StarCitizen-Live.lp5` | 4×3 touch, 6 dials (2 pages), 8 round | Dial 2 push |
+| **Razer Stream Controller** | `profiles/VerseMFD-StarCitizen-RazerSC.lp5` | 4×3 touch, 6 dials (2 pages), 8 round | Dial 2 push |
+| **Loupedeck Live S** | `profiles/VerseMFD-StarCitizen-LiveS.lp5` | 5×3 touch, 2 dials (4 pages), 4 round | Bottom dial push |
+| **Razer Stream Controller X** | `profiles/VerseMFD-StarCitizen-RazerSCX.lp5` | 5×3 LCD keys | Bottom-right key (slot 15) |
 
    See [profiles/PROFILE.md](profiles/PROFILE.md) for the complete button and dial maps. *(Devices outside the `LoupedeckCtFamily` touch-screen lineup — such as Loupedeck Original/Plus and Logi MX Creative Console — are not supported by this plugin family.)*
 6. Keep VerseMFD running with Star Citizen 5.0+ telemetry enabled.
@@ -49,7 +49,7 @@ Requires the .NET 10 SDK, Logi Plugin Service 6.4+, `LogiPluginTool` (`dotnet to
 # Rebuild the curated icon bundle (reads shared icons from ../../icons)
 python .\profiles\build_icons.py
 
-# Rebuild auto-pages.json, profiles/PROFILE.md, and all 5 device .lp5 profiles in dist/
+# Rebuild auto-pages.json, profiles/PROFILE.md, and all 5 device .lp5 profiles
 python .\profiles\build_profile.py
 
 # Run module unit tests
