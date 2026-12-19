@@ -163,13 +163,25 @@ internal sealed class Bridge : IDisposable
         if (linked) outgoing?.TryWrite(JsonSerializer.Serialize(message));
     }
 
-    private IEnumerable<string> LinkFiles()
+    private IEnumerable<string> LinkDirs()
     {
-        yield return Path.Combine(local, "VerseMFD", "links", "loupedeck.json");
+        yield return Path.Combine(local, "VerseMFD", "links");
         var packages = Path.Combine(local, "Packages");
         if (Directory.Exists(packages))
             foreach (var dir in Directory.GetDirectories(packages, "VerseGuide.VerseMFD_*"))
-                yield return Path.Combine(dir, "LocalState", "links", "loupedeck.json");
+                yield return Path.Combine(dir, "LocalState", "links");
+    }
+
+    private IEnumerable<string> LinkFiles()
+    {
+        foreach (var dir in LinkDirs())
+        {
+            if (!Directory.Exists(dir)) continue;
+            var exact = Path.Combine(dir, "loupedeck.json");
+            if (File.Exists(exact)) yield return exact;
+            foreach (var file in Directory.GetFiles(dir, "loupedeck-*.json"))
+                yield return file;
+        }
     }
 
     private JsonObject FindLink()
