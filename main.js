@@ -17,8 +17,8 @@
 // always made from them (never a layout of the library).
 "use strict";
 
-/** The plugin for Loupedeck this module comes with (its manifest's Version; the file in this folder). */
-var PLUGIN_VERSION = "0.1.0";
+/** The Loupedeck companion plugin version expected by this module (installed separately via Logi Marketplace or GitHub Releases). */
+var PLUGIN_VERSION = "1.0.0";
 /** A key's picture; a dial's part of the touch screen. */
 var KEY = [144, 144];
 var DIAL = [144, 144];
@@ -383,8 +383,8 @@ function remind() {
   if (!older(plugin, PLUGIN_VERSION)) return vmfd.notice("");
   if (vmfd.store.get("reminded") === PLUGIN_VERSION) return;
   vmfd.store.set("reminded", PLUGIN_VERSION);
-  vmfd.notice("Loupedeck runs " + (plugin ? "VerseMFD's plugin " + plugin : "an older VerseMFD plugin") + ". This module brings " + PLUGIN_VERSION + ". Install the updated VerseMFDLoupedeck.lplug4 package from the module folder.", {
-    title: "Install the plugin in Loupedeck again",
+  vmfd.notice("Loupedeck runs " + (plugin ? "VerseMFD's plugin " + plugin : "an older VerseMFD plugin") + ". This module expects " + PLUGIN_VERSION + ". Update the VerseMFD plugin from the Logi Marketplace (or github.com/bradsour/VerseMFD_Loupedeck/releases).", {
+    title: "Update the VerseMFD Loupedeck plugin",
 
   });
 }
@@ -392,7 +392,7 @@ function remind() {
 /** The module's status line (its card and window in VerseMFD). */
 function status() {
   if (!linked) {
-    vmfd.status("Waiting for Loupedeck (install the companion package)");
+    vmfd.status("Waiting for Loupedeck (install the VerseMFD plugin from the Logi Marketplace)");
     return;
   }
   var n = 0, d = 0;
@@ -403,7 +403,7 @@ function status() {
   var names = decks.map(function (x) { return x.name; }).filter(Boolean);
   var modeText = AUTO_ORDER.length ? " · " + (autoFollow ? "Auto: " : "Manual: ") + autoStateTitle(currentLogicalPageId()) : "";
   var text = "Connected" + (what.length ? " · " + what.join(", ") : " · no VerseMFD keys yet") + (names.length ? " on " + names.join(", ") : "") + modeText;
-  if (older(plugin, PLUGIN_VERSION)) text += " · plugin " + plugin + " is out of date. Install the update from the module folder.";
+  if (older(plugin, PLUGIN_VERSION)) text += " · plugin " + plugin + " is out of date. Update it from the Logi Marketplace.";
   vmfd.status(text);
 }
 

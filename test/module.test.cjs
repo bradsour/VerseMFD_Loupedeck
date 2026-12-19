@@ -64,7 +64,7 @@ vm.runInNewContext(fs.readFileSync(path.join(root, 'main.js'), 'utf8'), { vmfd, 
 
 // 1. Telemetry subscription & catalog exposure of bundled icons
 assert(subscriptions.length === 1 && subscriptions[0].paths.includes('vehicle.state.flight.state.gear'));
-onLink({ type: 'open', hello: { plugin: '0.1.0' } });
+onLink({ type: 'open', hello: { plugin: '1.0.0' } });
 const listMsg = messages.find(m => m.t === 'lists');
 assert(listMsg && listMsg.actions.some(a => a[0] === 'g:test'));
 assert(listMsg.actions.some(a => a[0] === 'l:toggle_auto_follow'));

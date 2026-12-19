@@ -5,7 +5,7 @@
     <RootNamespace>Loupedeck.VerseMFDLoupedeckPlugin</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>disable</Nullable>
-    <Version>0.1.0</Version>
+    <Version>1.0.0</Version>
     <LogiServiceDir Condition="'$(LogiServiceDir)' == ''">C:\Program Files\Logi\LogiPluginService</LogiServiceDir>
   </PropertyGroup>
   <ItemGroup>

@@ -1,7 +1,7 @@
 {
   "id": "loupedeck-pm7dk",
   "name": "Loupedeck",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "icon": "icon.svg",
   "author": "bradsour",
   "author_url": "https://github.com/bradsour",
@@ -83,7 +83,7 @@
     {
       "type": "note",
       "label": "How to set it up",
-      "text": "1. Open this module's folder and double-click VerseMFDLoupedeck.lplug4 to install the Loupedeck companion plugin.\n2. In Loupedeck, enable VerseMFD in Hide and show plugins, or import your device's 16-page Auto Follow .lp5 profile from the profiles/ folder (CT, Live, Live S, Razer Stream Controller, or Stream Controller X).\n3. Push Dial 2 (or Square 1 on CT / bottom-right key on Stream Controller X) at any time to toggle Auto Follow vs. Manual mode. Keep VerseMFD running."
+      "text": "1. Install the VerseMFD companion plugin (and optional Star Citizen device profile) from the Logi Marketplace — or download them from https://github.com/bradsour/VerseMFD_Loupedeck/releases.\n2. In Loupedeck, import your device's 16-page Auto Follow .lp5 profile (CT, Live, Live S, Razer Stream Controller, or Stream Controller X) or add VerseMFD key / dial actions manually.\n3. Push Dial 2 (or Square 1 on CT / bottom-right key on Stream Controller X) at any time to toggle Auto Follow vs. Manual mode. Keep VerseMFD running."
     }
   ]
 }

@@ -239,7 +239,7 @@ internal sealed class Bridge : IDisposable
         using var attempt = CancellationTokenSource.CreateLinkedTokenSource(stop);
         attempt.CancelAfter(TimeSpan.FromSeconds(8));
         await socket.ConnectAsync(new Uri($"ws://127.0.0.1:{link["port"].GetValue<int>()}"), attempt.Token);
-        var hello = JsonSerializer.Serialize(new { t = "hello", token = link["token"].GetValue<string>(), app = "Loupedeck", plugin = "0.1.0" });
+        var hello = JsonSerializer.Serialize(new { t = "hello", token = link["token"].GetValue<string>(), app = "Loupedeck", plugin = "1.0.0" });
         await socket.SendAsync(Encoding.UTF8.GetBytes(hello), WebSocketMessageType.Text, true, attempt.Token);
         var first = await ReadAsync(socket, attempt.Token);
         if (first?["t"]?.ToString() != "welcome") return;
