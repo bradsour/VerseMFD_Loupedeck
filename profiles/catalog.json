@@ -1,0 +1,3289 @@
+{
+  "actions": [
+    [
+      "g:pc_pit_inventory",
+      "PC pit inventory",
+      "Player choice",
+      "",
+      "Inventory"
+    ],
+    [
+      "g:visor_wipe",
+      "Visor wipe",
+      "Player",
+      "",
+      "Visor wipe"
+    ],
+    [
+      "g:v_starmap",
+      "Starmap",
+      "Player",
+      "",
+      "Starmap"
+    ],
+    [
+      "g:toggle_flashlight",
+      "Toggle flashlight",
+      "Player",
+      "",
+      "Flashlight"
+    ],
+    [
+      "g:toggleEquipHelmet",
+      "Toggle equip helmet",
+      "Player",
+      "",
+      "Helmet"
+    ],
+    [
+      "g:mobiglas",
+      "mobiGlas",
+      "Player",
+      "",
+      "Mobiglas"
+    ],
+    [
+      "g:foip_viewownplayer",
+      "FOIP viewownplayer",
+      "Player input optical tracking",
+      "",
+      "Self view"
+    ],
+    [
+      "g:foip_cyclechannel",
+      "FOIP cyclechannel",
+      "Player input optical tracking",
+      "",
+      "FOIP channel"
+    ],
+    [
+      "g:hmd_theater_mode_toggle",
+      "HMD theater mode toggle",
+      "Player input optical tracking",
+      "",
+      "Theater"
+    ],
+    [
+      "g:hmd_recenter",
+      "HMD recenter",
+      "Player input optical tracking",
+      "",
+      "Vr recenter"
+    ],
+    [
+      "g:hmd_toggle",
+      "HMD toggle",
+      "Player input optical tracking",
+      "",
+      "Vr"
+    ],
+    [
+      "g:headtrack_recenter_device",
+      "Headtrack recenter device",
+      "Player input optical tracking",
+      "",
+      "Recenter"
+    ],
+    [
+      "g:headtrack_enabled",
+      "Headtrack enabled",
+      "Player input optical tracking",
+      "",
+      "Head tracking"
+    ],
+    [
+      "g:emote_launch",
+      "Emote launch",
+      "Player emotes",
+      "",
+      "Launch"
+    ],
+    [
+      "g:emote_smell",
+      "Emote smell",
+      "Player emotes",
+      "",
+      "Smell"
+    ],
+    [
+      "g:emote_burp",
+      "Emote burp",
+      "Player emotes",
+      "",
+      "Burp"
+    ],
+    [
+      "g:emote_chicken",
+      "Emote chicken",
+      "Player emotes",
+      "",
+      "Chicken"
+    ],
+    [
+      "g:emote_gloat",
+      "Emote gloat",
+      "Player emotes",
+      "",
+      "Gloat"
+    ],
+    [
+      "g:emote_threaten",
+      "Emote threaten",
+      "Player emotes",
+      "",
+      "Threaten"
+    ],
+    [
+      "g:emote_taunt",
+      "Emote taunt",
+      "Player emotes",
+      "",
+      "Taunt"
+    ],
+    [
+      "g:emote_rude",
+      "Emote rude",
+      "Player emotes",
+      "",
+      "Rude"
+    ],
+    [
+      "g:emote_angry",
+      "Emote angry",
+      "Player emotes",
+      "",
+      "Angry"
+    ],
+    [
+      "g:emote_failure",
+      "Emote failure",
+      "Player emotes",
+      "",
+      "Failure"
+    ],
+    [
+      "g:emote_cry",
+      "Emote cry",
+      "Player emotes",
+      "",
+      "Cry"
+    ],
+    [
+      "g:emote_gasp",
+      "Emote gasp",
+      "Player emotes",
+      "",
+      "Gasp"
+    ],
+    [
+      "g:emote_whistle",
+      "Emote whistle",
+      "Player emotes",
+      "",
+      "Whistle"
+    ],
+    [
+      "g:emote_blah",
+      "Emote blah",
+      "Player emotes",
+      "",
+      "Blah"
+    ],
+    [
+      "g:emote_bored",
+      "Emote bored",
+      "Player emotes",
+      "",
+      "Bored"
+    ],
+    [
+      "g:emote_sleep",
+      "Emote sleep",
+      "Player emotes",
+      "",
+      "Sleep"
+    ],
+    [
+      "g:emote_sit",
+      "Emote sit",
+      "Player emotes",
+      "",
+      "Sit"
+    ],
+    [
+      "g:emote_wait",
+      "Emote wait",
+      "Player emotes",
+      "",
+      "Wait"
+    ],
+    [
+      "g:emote_come",
+      "Emote come",
+      "Player emotes",
+      "",
+      "Come"
+    ],
+    [
+      "g:emote_point",
+      "Emote point",
+      "Player emotes",
+      "",
+      "Point"
+    ],
+    [
+      "g:emote_flirt",
+      "Emote flirt",
+      "Player emotes",
+      "",
+      "Flirt"
+    ],
+    [
+      "g:emote_flex",
+      "Emote flex",
+      "Player emotes",
+      "",
+      "Flex"
+    ],
+    [
+      "g:emote_dance",
+      "Emote dance",
+      "Player emotes",
+      "",
+      "Dance"
+    ],
+    [
+      "g:emote_laugh",
+      "Emote laugh",
+      "Player emotes",
+      "",
+      "Laugh"
+    ],
+    [
+      "g:emote_clap",
+      "Emote clap",
+      "Player emotes",
+      "",
+      "Clap"
+    ],
+    [
+      "g:emote_cheer",
+      "Emote cheer",
+      "Player emotes",
+      "",
+      "Cheer"
+    ],
+    [
+      "g:emote_atease",
+      "Emote atease",
+      "Player emotes",
+      "",
+      "At ease"
+    ],
+    [
+      "g:emote_attention",
+      "Emote attention",
+      "Player emotes",
+      "",
+      "Attention"
+    ],
+    [
+      "g:emote_bow",
+      "Emote bow",
+      "Player emotes",
+      "",
+      "Bow"
+    ],
+    [
+      "g:emote_salute",
+      "Emote salute",
+      "Player emotes",
+      "",
+      "Salute"
+    ],
+    [
+      "g:emote_greet",
+      "Emote greet",
+      "Player emotes",
+      "",
+      "Greet"
+    ],
+    [
+      "g:emote_wave",
+      "Emote wave",
+      "Player emotes",
+      "",
+      "Wave"
+    ],
+    [
+      "g:emote_disagree",
+      "Emote disagree",
+      "Player emotes",
+      "",
+      "Disagree"
+    ],
+    [
+      "g:emote_agree",
+      "Emote agree",
+      "Player emotes",
+      "",
+      "Agree"
+    ],
+    [
+      "g:v_atc_loading_area_request",
+      "ATC loading area request",
+      "Spaceship movement",
+      "",
+      "Loading area"
+    ],
+    [
+      "g:v_transform_cycle",
+      "Transform cycle",
+      "Spaceship movement",
+      "vehicle.state.flight.state.transformation",
+      "Transform"
+    ],
+    [
+      "g:v_vtol_toggle",
+      "VTOL toggle",
+      "Spaceship movement",
+      "vehicle.state.flight.state.vtol",
+      "VTOL"
+    ],
+    [
+      "g:v_toggle_landing_system",
+      "Toggle landing system",
+      "Spaceship movement",
+      "vehicle.state.flight.state.gear",
+      "Gear"
+    ],
+    [
+      "g:v_master_mode_cycle",
+      "Master mode cycle",
+      "Spaceship movement",
+      "vehicle.state.master_mode.mode",
+      "Master mode"
+    ],
+    [
+      "g:v_ifcs_reset_gmeter_max",
+      "IFCS reset gmeter max",
+      "Spaceship movement",
+      "",
+      "G-force"
+    ],
+    [
+      "g:v_lights",
+      "Lights",
+      "Lights controller",
+      "",
+      "Lights"
+    ],
+    [
+      "g:v_target_hail",
+      "Target hail",
+      "Spaceship target hailing",
+      "",
+      "Hail"
+    ],
+    [
+      "g:v_invoke_ping",
+      "Invoke ping",
+      "Spaceship radar",
+      "",
+      "Ping"
+    ],
+    [
+      "g:v_toggle_docking_request",
+      "Toggle docking request",
+      "Spaceship docking",
+      "",
+      "Dock"
+    ],
+    [
+      "g:v_atc_request",
+      "ATC request",
+      "Spaceship movement",
+      "",
+      "ATC"
+    ],
+    [
+      "g:v_toggle_qdrive_engagement",
+      "Toggle qdrive engagement",
+      "Spaceship quantum",
+      "vehicle.state.master_mode.spooled",
+      "Quantum"
+    ],
+    [
+      "g:v_flightready",
+      "Flightready",
+      "Spaceship general",
+      "",
+      "Flight ready"
+    ],
+    [
+      "g:v_power_toggle_shields",
+      "Power toggle shields",
+      "Spaceship power",
+      "vehicle.state.power.shield_generators",
+      "Shields"
+    ],
+    [
+      "g:v_power_toggle_weapons",
+      "Power toggle weapons",
+      "Spaceship power",
+      "vehicle.state.power.weapons",
+      "Weapons"
+    ],
+    [
+      "g:v_power_toggle_thrusters",
+      "Power toggle thrusters",
+      "Spaceship power",
+      "vehicle.state.power.engines",
+      "Engines"
+    ],
+    [
+      "g:v_power_toggle",
+      "Power toggle",
+      "Spaceship power",
+      "vehicle.state.power.powerplants",
+      "Plant"
+    ],
+    [
+      "g:v_toggle_all_portlocks",
+      "Toggle all portlocks",
+      "Seat general",
+      "",
+      "Port locks"
+    ],
+    [
+      "g:v_toggle_all_doorlocks",
+      "Toggle all doorlocks",
+      "Seat general",
+      "vehicle.state.doors.lock_state",
+      "Locks"
+    ],
+    [
+      "g:v_toggle_all_doors",
+      "Toggle all doors",
+      "Seat general",
+      "vehicle.state.doors.open_state",
+      "Doors"
+    ],
+    [
+      "g:v_self_destruct",
+      "Self destruct",
+      "Spaceship general",
+      "",
+      "Self-destruct"
+    ],
+    [
+      "g:v_emergency_exit",
+      "Emergency exit",
+      "Seat general",
+      "",
+      "Exit seat"
+    ],
+    [
+      "g:v_eject",
+      "Eject",
+      "Seat general",
+      "",
+      "Eject"
+    ],
+    [
+      "g:v_operator_mode_cycle_forward",
+      "Operator mode cycle forward",
+      "Seat general",
+      "",
+      "Next"
+    ],
+    [
+      "g:v_operator_mode_cycle_back",
+      "Operator mode cycle back",
+      "Seat general",
+      "",
+      "Previous"
+    ],
+    [
+      "g:v_set_refuel_mode",
+      "Set refuel mode",
+      "Seat general",
+      "actor.state.operator_mode",
+      "Refuel"
+    ],
+    [
+      "g:v_set_salvage_mode",
+      "Set salvage mode",
+      "Seat general",
+      "actor.state.operator_mode",
+      "Salvage"
+    ],
+    [
+      "g:v_set_mining_mode",
+      "Set mining mode",
+      "Seat general",
+      "actor.state.operator_mode",
+      "Mining"
+    ],
+    [
+      "g:v_set_quantum_mode",
+      "Set quantum mode",
+      "Seat general",
+      "actor.state.operator_mode",
+      "Quantum"
+    ],
+    [
+      "g:v_set_scan_mode",
+      "Set scan mode",
+      "Seat general",
+      "actor.state.operator_mode",
+      "Scan"
+    ],
+    [
+      "g:v_set_guns_mode",
+      "Set guns mode",
+      "Seat general",
+      "actor.state.operator_mode",
+      "Guns"
+    ],
+    [
+      "g:v_set_flight_mode",
+      "Set flight mode",
+      "Seat general",
+      "actor.state.operator_mode",
+      "Flight"
+    ],
+    [
+      "g:v_dec_scan_focus_level",
+      "Dec scan focus level",
+      "Spaceship scanning",
+      "",
+      "Focus −"
+    ],
+    [
+      "g:v_inc_scan_focus_level",
+      "Inc scan focus level",
+      "Spaceship scanning",
+      "",
+      "Focus +"
+    ],
+    [
+      "g:v_scanning_trigger_scan",
+      "Scanning trigger scan",
+      "Spaceship scanning",
+      "",
+      "Scan"
+    ],
+    [
+      "g:v_ifcs_proximity_assist_toggle",
+      "IFCS proximity assist toggle",
+      "Spaceship movement",
+      "vehicle.state.flight.settings.ifcs_proximity_assist.enabled",
+      "Proximity"
+    ],
+    [
+      "g:v_ifcs_speed_limiter_toggle",
+      "IFCS speed limiter toggle",
+      "Spaceship movement",
+      "vehicle.state.flight.settings.ifcs_speed_limiter.enabled",
+      "Limiter"
+    ],
+    [
+      "g:v_ifcs_command_toggle",
+      "IFCS command toggle",
+      "Spaceship movement",
+      "vehicle.state.flight.settings.ifcs_command_behaviour.enabled",
+      "Command"
+    ],
+    [
+      "g:v_ifcs_wind_compensation_toggle",
+      "IFCS wind compensation toggle",
+      "Spaceship movement",
+      "vehicle.state.flight.settings.ifcs_wind_compensation.enabled",
+      "Wind comp."
+    ],
+    [
+      "g:v_ifcs_gravity_compensation_toggle",
+      "IFCS gravity compensation toggle",
+      "Spaceship movement",
+      "vehicle.state.flight.settings.ifcs_gravity_compensation.enabled",
+      "Gravity comp."
+    ],
+    [
+      "g:v_ifcs_toggle_gforce_safety",
+      "IFCS toggle gforce safety",
+      "Spaceship movement",
+      "vehicle.state.flight.settings.ifcs_g_safe.enabled",
+      "G-safe"
+    ],
+    [
+      "g:v_ifcs_stability_toggle",
+      "IFCS stability toggle",
+      "Spaceship movement",
+      "vehicle.state.flight.settings.ifcs_stability.enabled",
+      "Stability"
+    ],
+    [
+      "g:v_ifcs_toggle_esp",
+      "IFCS toggle ESP",
+      "Spaceship movement",
+      "vehicle.state.flight.settings.ifcs_esp.enabled",
+      "ESP"
+    ],
+    [
+      "g:v_ifcs_vector_decoupling_toggle",
+      "IFCS vector decoupling toggle",
+      "Spaceship movement",
+      "vehicle.state.flight.settings.ifcs_coupled.enabled",
+      "Coupled"
+    ],
+    [
+      "g:v_ifcs_core_toggle",
+      "IFCS core toggle",
+      "Spaceship movement",
+      "vehicle.state.flight.settings.ifcs_core.enabled",
+      "IFCS"
+    ],
+    [
+      "g:v_ifcs_speed_limiter_down",
+      "IFCS speed limiter down",
+      "Spaceship movement",
+      "",
+      "Limit −"
+    ],
+    [
+      "g:v_ifcs_speed_limiter_up",
+      "IFCS speed limiter up",
+      "Spaceship movement",
+      "",
+      "Limit +"
+    ],
+    [
+      "g:v_ifcs_throttle_swap_mode",
+      "IFCS throttle swap mode",
+      "Spaceship movement",
+      "",
+      "Throttle mode"
+    ],
+    [
+      "g:v_flight_advanced_hud_toggle",
+      "Flight advanced HUD toggle",
+      "Spaceship movement",
+      "",
+      "Advanced HUD"
+    ],
+    [
+      "g:v_light_amplification_toggle",
+      "Light amplification toggle",
+      "Seat general",
+      "vehicle.state.flight.settings.flight_light_amplification",
+      "Light amplification"
+    ],
+    [
+      "g:v_weapon_ui_scale_toggle",
+      "Weapon UI scale toggle",
+      "Spaceship weapons",
+      "",
+      "UI scale"
+    ],
+    [
+      "g:v_weapon_pip_combination_type_toggle",
+      "Weapon pip combination type toggle",
+      "Spaceship weapons",
+      "",
+      "Pip mode"
+    ],
+    [
+      "g:v_weapon_pip_toggle_lead_lag",
+      "Weapon pip toggle lead lag",
+      "Spaceship weapons",
+      "",
+      "Lead / lag"
+    ],
+    [
+      "g:v_weapon_pip_fade_toggle",
+      "Weapon pip fade toggle",
+      "Spaceship weapons",
+      "",
+      "Pip fade"
+    ],
+    [
+      "g:v_weapon_pip_prec_line_toggle",
+      "Weapon pip prec line toggle",
+      "Spaceship weapons",
+      "weapons.settings.precision_lines",
+      "Precision lines"
+    ],
+    [
+      "g:v_weapon_staggered_fire_toggle",
+      "Weapon staggered fire toggle",
+      "Spaceship weapons",
+      "weapons.settings.staggered_fire",
+      "Staggered fire"
+    ],
+    [
+      "g:v_weapon_gimbals_state_toggle",
+      "Weapon gimbals state toggle",
+      "Spaceship weapons",
+      "weapons.settings.gimbals_locked",
+      "Gimbals locked"
+    ],
+    [
+      "g:v_enter_remote_turret_3",
+      "Enter remote turret 3",
+      "Seat general",
+      "",
+      "Turret 3"
+    ],
+    [
+      "g:v_enter_remote_turret_2",
+      "Enter remote turret 2",
+      "Seat general",
+      "",
+      "Turret 2"
+    ],
+    [
+      "g:v_enter_remote_turret_1",
+      "Enter remote turret 1",
+      "Seat general",
+      "",
+      "Turret 1"
+    ],
+    [
+      "g:v_jettison_volatile_cargo",
+      "Jettison volatile cargo",
+      "Spaceship mining",
+      "",
+      "Jettison"
+    ],
+    [
+      "g:v_mining_use_permanent_modifier",
+      "Mining use permanent modifier",
+      "Spaceship mining",
+      "",
+      "Modifier"
+    ],
+    [
+      "g:v_mining_use_consumable3",
+      "Mining use consumable3",
+      "Spaceship mining",
+      "",
+      "Module 3"
+    ],
+    [
+      "g:v_mining_use_consumable2",
+      "Mining use consumable2",
+      "Spaceship mining",
+      "",
+      "Module 2"
+    ],
+    [
+      "g:v_mining_use_consumable1",
+      "Mining use consumable1",
+      "Spaceship mining",
+      "",
+      "Module 1"
+    ],
+    [
+      "g:v_toggle_mining_laser_type",
+      "Toggle mining laser type",
+      "Spaceship mining",
+      "",
+      "Laser type"
+    ],
+    [
+      "g:tractor_beam_vehicle_decrease_distance",
+      "Tractor beam vehicle decrease distance",
+      "Spaceship salvage",
+      "",
+      "Tractor −"
+    ],
+    [
+      "g:tractor_beam_vehicle_increase_distance",
+      "Tractor beam vehicle increase distance",
+      "Spaceship salvage",
+      "",
+      "Tractor +"
+    ],
+    [
+      "g:v_salvage_reset_gimbal",
+      "Salvage reset gimbal",
+      "Spaceship salvage",
+      "",
+      "Reset gimbal"
+    ],
+    [
+      "g:v_salvage_toggle_gimbal_mode",
+      "Salvage toggle gimbal mode",
+      "Spaceship salvage",
+      "",
+      "Gimbal mode"
+    ],
+    [
+      "g:v_salvage_toggle_beam_spacing_axis",
+      "Salvage toggle beam spacing axis",
+      "Spaceship salvage",
+      "",
+      "Spacing axis"
+    ],
+    [
+      "g:v_salvage_decrease_beam_spacing",
+      "Salvage decrease beam spacing",
+      "Spaceship salvage",
+      "",
+      "Spacing −"
+    ],
+    [
+      "g:v_salvage_increase_beam_spacing",
+      "Salvage increase beam spacing",
+      "Spaceship salvage",
+      "",
+      "Spacing +"
+    ],
+    [
+      "g:v_salvage_cycle_modifiers_structural",
+      "Salvage cycle modifiers structural",
+      "Spaceship salvage",
+      "",
+      "Structural"
+    ],
+    [
+      "g:v_salvage_cycle_modifiers_right",
+      "Salvage cycle modifiers right",
+      "Spaceship salvage",
+      "",
+      "Right modifiers"
+    ],
+    [
+      "g:v_salvage_cycle_modifiers_left",
+      "Salvage cycle modifiers left",
+      "Spaceship salvage",
+      "",
+      "Left modifiers"
+    ],
+    [
+      "g:v_salvage_cycle_modifiers_focused",
+      "Salvage cycle modifiers focused",
+      "Spaceship salvage",
+      "",
+      "Modifiers"
+    ],
+    [
+      "g:v_salvage_focus_disintegrate",
+      "Salvage focus disintegrate",
+      "Spaceship salvage",
+      "",
+      "Disintegrate"
+    ],
+    [
+      "g:v_salvage_focus_fracture",
+      "Salvage focus fracture",
+      "Spaceship salvage",
+      "",
+      "Fracture"
+    ],
+    [
+      "g:v_salvage_focus_right",
+      "Salvage focus right",
+      "Spaceship salvage",
+      "",
+      "Right head"
+    ],
+    [
+      "g:v_salvage_focus_left",
+      "Salvage focus left",
+      "Spaceship salvage",
+      "",
+      "Left head"
+    ],
+    [
+      "g:v_salvage_focus_all_heads",
+      "Salvage focus all heads",
+      "Spaceship salvage",
+      "",
+      "All heads"
+    ],
+    [
+      "g:v_lights_off",
+      "Lights off",
+      "Lights controller",
+      "",
+      "Lights off"
+    ],
+    [
+      "g:v_lights_on",
+      "Lights on",
+      "Lights controller",
+      "",
+      "Lights on"
+    ],
+    [
+      "g:v_close_all_doors",
+      "Close all doors",
+      "Seat general",
+      "",
+      "Close all doors"
+    ],
+    [
+      "g:v_lock_all_doors",
+      "Lock all doors",
+      "Seat general",
+      "",
+      "Lock all doors"
+    ],
+    [
+      "g:v_lock_all_ports",
+      "Lock all ports",
+      "Seat general",
+      "",
+      "Lock all ports"
+    ],
+    [
+      "g:v_open_all_doors",
+      "Open all doors",
+      "Seat general",
+      "",
+      "Open all doors"
+    ],
+    [
+      "g:v_unlock_all_doors",
+      "Unlock all doors",
+      "Seat general",
+      "",
+      "Unlock all doors"
+    ],
+    [
+      "g:v_unlock_all_ports",
+      "Unlock all ports",
+      "Seat general",
+      "",
+      "Unlock all ports"
+    ],
+    [
+      "g:v_light_amplification_off",
+      "Light amplification off",
+      "Seat general",
+      "",
+      "Light amplification off"
+    ],
+    [
+      "g:v_light_amplification_on",
+      "Light amplification on",
+      "Seat general",
+      "",
+      "Light amplification on"
+    ],
+    [
+      "g:v_deploy_landing_system",
+      "Deploy landing system",
+      "Spaceship movement",
+      "",
+      "Deploy landing system"
+    ],
+    [
+      "g:v_retract_landing_system",
+      "Retract landing system",
+      "Spaceship movement",
+      "",
+      "Retract landing system"
+    ],
+    [
+      "g:v_flight_advanced_hud_off",
+      "Flight advanced HUD off",
+      "Spaceship movement",
+      "",
+      "Flight advanced HUD off"
+    ],
+    [
+      "g:v_flight_advanced_hud_on",
+      "Flight advanced HUD on",
+      "Spaceship movement",
+      "",
+      "Flight advanced HUD on"
+    ],
+    [
+      "g:v_ifcs_gsafe_on",
+      "IFCS G-safe on",
+      "Spaceship movement",
+      "",
+      "IFCS G-safe on"
+    ],
+    [
+      "g:v_ifcs_gsafe_off",
+      "IFCS G-safe off",
+      "Spaceship movement",
+      "",
+      "IFCS G-safe off"
+    ],
+    [
+      "g:v_ifcs_command_off",
+      "IFCS command off",
+      "Spaceship movement",
+      "",
+      "IFCS command off"
+    ],
+    [
+      "g:v_ifcs_command_on",
+      "IFCS command on",
+      "Spaceship movement",
+      "",
+      "IFCS command on"
+    ],
+    [
+      "g:v_ifcs_core_off",
+      "IFCS core off",
+      "Spaceship movement",
+      "",
+      "IFCS core off"
+    ],
+    [
+      "g:v_ifcs_core_on",
+      "IFCS core on",
+      "Spaceship movement",
+      "",
+      "IFCS core on"
+    ],
+    [
+      "g:v_ifcs_gravity_compensation_off",
+      "IFCS gravity compensation off",
+      "Spaceship movement",
+      "",
+      "IFCS gravity compensation off"
+    ],
+    [
+      "g:v_ifcs_gravity_compensation_on",
+      "IFCS gravity compensation on",
+      "Spaceship movement",
+      "",
+      "IFCS gravity compensation on"
+    ],
+    [
+      "g:v_ifcs_proximity_assist_off",
+      "IFCS proximity assist off",
+      "Spaceship movement",
+      "",
+      "IFCS proximity assist off"
+    ],
+    [
+      "g:v_ifcs_proximity_assist_on",
+      "IFCS proximity assist on",
+      "Spaceship movement",
+      "",
+      "IFCS proximity assist on"
+    ],
+    [
+      "g:v_ifcs_speed_limiter_off",
+      "IFCS speed limiter off",
+      "Spaceship movement",
+      "",
+      "IFCS speed limiter off"
+    ],
+    [
+      "g:v_ifcs_speed_limiter_on",
+      "IFCS speed limiter on",
+      "Spaceship movement",
+      "",
+      "IFCS speed limiter on"
+    ],
+    [
+      "g:v_ifcs_stability_off",
+      "IFCS stability off",
+      "Spaceship movement",
+      "",
+      "IFCS stability off"
+    ],
+    [
+      "g:v_ifcs_stability_on",
+      "IFCS stability on",
+      "Spaceship movement",
+      "",
+      "IFCS stability on"
+    ],
+    [
+      "g:v_ifcs_vector_decoupling_off",
+      "IFCS vector decoupling off",
+      "Spaceship movement",
+      "",
+      "IFCS vector decoupling off"
+    ],
+    [
+      "g:v_ifcs_vector_decoupling_on",
+      "IFCS vector decoupling on",
+      "Spaceship movement",
+      "",
+      "IFCS vector decoupling on"
+    ],
+    [
+      "g:v_ifcs_wind_compensation_off",
+      "IFCS wind compensation off",
+      "Spaceship movement",
+      "",
+      "IFCS wind compensation off"
+    ],
+    [
+      "g:v_ifcs_wind_compensation_on",
+      "IFCS wind compensation on",
+      "Spaceship movement",
+      "",
+      "IFCS wind compensation on"
+    ],
+    [
+      "g:v_ifcs_throttle_set_sticky",
+      "IFCS throttle set sticky",
+      "Spaceship movement",
+      "",
+      "IFCS throttle set sticky"
+    ],
+    [
+      "g:v_ifcs_throttle_set_normal",
+      "IFCS throttle set normal",
+      "Spaceship movement",
+      "",
+      "IFCS throttle set normal"
+    ],
+    [
+      "g:v_master_mode_set_nav",
+      "Master mode set NAV",
+      "Spaceship movement",
+      "",
+      "Master mode set NAV"
+    ],
+    [
+      "g:v_master_mode_set_scm",
+      "Master mode set SCM",
+      "Spaceship movement",
+      "",
+      "Master mode set SCM"
+    ],
+    [
+      "g:v_transform_deploy",
+      "Transform deploy",
+      "Spaceship movement",
+      "",
+      "Transform deploy"
+    ],
+    [
+      "g:v_transform_retract",
+      "Transform retract",
+      "Spaceship movement",
+      "",
+      "Transform retract"
+    ],
+    [
+      "g:v_vtol_off",
+      "VTOL off",
+      "Spaceship movement",
+      "",
+      "VTOL off"
+    ],
+    [
+      "g:v_vtol_on",
+      "VTOL on",
+      "Spaceship movement",
+      "",
+      "VTOL on"
+    ],
+    [
+      "g:v_power_set_off",
+      "Power set off",
+      "Spaceship power",
+      "",
+      "Power set off"
+    ],
+    [
+      "g:v_power_set_on",
+      "Power set on",
+      "Spaceship power",
+      "",
+      "Power set on"
+    ],
+    [
+      "g:v_power_set_shields_off",
+      "Power set shields off",
+      "Spaceship power",
+      "",
+      "Power set shields off"
+    ],
+    [
+      "g:v_power_set_shields_on",
+      "Power set shields on",
+      "Spaceship power",
+      "",
+      "Power set shields on"
+    ],
+    [
+      "g:v_power_set_thrusters_off",
+      "Power set thrusters off",
+      "Spaceship power",
+      "",
+      "Power set thrusters off"
+    ],
+    [
+      "g:v_power_set_thrusters_on",
+      "Power set thrusters on",
+      "Spaceship power",
+      "",
+      "Power set thrusters on"
+    ],
+    [
+      "g:v_power_set_weapons_off",
+      "Power set weapons off",
+      "Spaceship power",
+      "",
+      "Power set weapons off"
+    ],
+    [
+      "g:v_power_set_weapons_on",
+      "Power set weapons on",
+      "Spaceship power",
+      "",
+      "Power set weapons on"
+    ],
+    [
+      "g:v_weapon_gimbals_state_set_locked",
+      "Weapon gimbals state set locked",
+      "Spaceship weapons",
+      "",
+      "Weapon gimbals state set locked"
+    ],
+    [
+      "g:v_weapon_gimbals_state_set_unlocked",
+      "Weapon gimbals state set unlocked",
+      "Spaceship weapons",
+      "",
+      "Weapon gimbals state set unlocked"
+    ],
+    [
+      "g:v_weapon_pip_combination_type_set_combined_weapon_group",
+      "Weapon pip combination type set combined weapon group",
+      "Spaceship weapons",
+      "",
+      "Weapon pip combination type set combined weapon group"
+    ],
+    [
+      "g:v_weapon_pip_combination_type_set_single",
+      "Weapon pip combination type set single",
+      "Spaceship weapons",
+      "",
+      "Weapon pip combination type set single"
+    ],
+    [
+      "g:v_weapon_pip_fade_off",
+      "Weapon pip fade off",
+      "Spaceship weapons",
+      "",
+      "Weapon pip fade off"
+    ],
+    [
+      "g:v_weapon_pip_fade_on",
+      "Weapon pip fade on",
+      "Spaceship weapons",
+      "",
+      "Weapon pip fade on"
+    ],
+    [
+      "g:v_weapon_pip_prec_line_off",
+      "Weapon pip prec line off",
+      "Spaceship weapons",
+      "",
+      "Weapon pip prec line off"
+    ],
+    [
+      "g:v_weapon_pip_prec_line_on",
+      "Weapon pip prec line on",
+      "Spaceship weapons",
+      "",
+      "Weapon pip prec line on"
+    ],
+    [
+      "g:v_weapon_pip_set_lag",
+      "Weapon pip set lag",
+      "Spaceship weapons",
+      "",
+      "Weapon pip set lag"
+    ],
+    [
+      "g:v_weapon_pip_set_lead",
+      "Weapon pip set lead",
+      "Spaceship weapons",
+      "",
+      "Weapon pip set lead"
+    ],
+    [
+      "g:v_weapon_staggered_fire_off",
+      "Weapon staggered fire off",
+      "Spaceship weapons",
+      "",
+      "Weapon staggered fire off"
+    ],
+    [
+      "g:v_weapon_staggered_fire_on",
+      "Weapon staggered fire on",
+      "Spaceship weapons",
+      "",
+      "Weapon staggered fire on"
+    ],
+    [
+      "g:v_weapon_ui_scale_off",
+      "Weapon UI scale off",
+      "Spaceship weapons",
+      "",
+      "Weapon UI scale off"
+    ],
+    [
+      "g:v_weapon_ui_scale_on",
+      "Weapon UI scale on",
+      "Spaceship weapons",
+      "",
+      "Weapon UI scale on"
+    ]
+  ],
+  "values": [
+    [
+      "actor.state.operator_mode",
+      "Operator mode",
+      "You",
+      "enum",
+      false,
+      "Refuel"
+    ],
+    [
+      "actor.state.crime_stat",
+      "CrimeStat",
+      "You",
+      "number",
+      false,
+      "CrimeStat"
+    ],
+    [
+      "actor.state.player_name",
+      "Player name",
+      "You",
+      "text",
+      false,
+      "Player name"
+    ],
+    [
+      "actor.vitals.body_temperature.current",
+      "Body temperature",
+      "You",
+      "number",
+      false,
+      "Body temperature"
+    ],
+    [
+      "actor.vitals.body_temperature.max",
+      "Body temperature (max)",
+      "You",
+      "number",
+      false,
+      "Body temperature (max)"
+    ],
+    [
+      "actor.environment.breathable_atmosphere",
+      "Breathable air",
+      "You",
+      "bool",
+      false,
+      "Breathable air"
+    ],
+    [
+      "actor.vitals.gravity",
+      "Gravity",
+      "You",
+      "number",
+      false,
+      "Gravity"
+    ],
+    [
+      "actor.vitals.health.current",
+      "Health",
+      "You",
+      "number",
+      true,
+      "Health"
+    ],
+    [
+      "actor.vitals.health.max",
+      "Health (max)",
+      "You",
+      "number",
+      false,
+      "Health (max)"
+    ],
+    [
+      "actor.vitals.thirst.current",
+      "Hydration",
+      "You",
+      "number",
+      true,
+      "Hydration"
+    ],
+    [
+      "actor.vitals.thirst.max",
+      "Hydration (max)",
+      "You",
+      "number",
+      false,
+      "Hydration (max)"
+    ],
+    [
+      "actor.vitals.intoxication_level",
+      "Intoxication",
+      "You",
+      "number",
+      false,
+      "Intoxication"
+    ],
+    [
+      "actor.vitals.hunger.current",
+      "Nutrition",
+      "You",
+      "number",
+      true,
+      "Nutrition"
+    ],
+    [
+      "actor.vitals.hunger.max",
+      "Nutrition (max)",
+      "You",
+      "number",
+      false,
+      "Nutrition (max)"
+    ],
+    [
+      "actor.state.locomotion",
+      "On foot / EVA / seated",
+      "You",
+      "enum",
+      false,
+      "Movement"
+    ],
+    [
+      "actor.environment.external_temperature",
+      "Outside temperature",
+      "You",
+      "number",
+      true,
+      "Outside"
+    ],
+    [
+      "actor.vitals.oxygen.current",
+      "Oxygen",
+      "You",
+      "number",
+      true,
+      "Oxygen"
+    ],
+    [
+      "actor.vitals.oxygen.max",
+      "Oxygen (max)",
+      "You",
+      "number",
+      false,
+      "Oxygen (max)"
+    ],
+    [
+      "actor.vitals.pressure",
+      "Pressure",
+      "You",
+      "number",
+      true,
+      "Pressure"
+    ],
+    [
+      "actor.vitals.heart_rate",
+      "Pulse",
+      "You",
+      "number",
+      false,
+      "Pulse"
+    ],
+    [
+      "actor.environment.ambient_radiation_rate",
+      "Radiation",
+      "You",
+      "number",
+      false,
+      "Radiation"
+    ],
+    [
+      "actor.state.seat_name",
+      "Seat (id)",
+      "You",
+      "text",
+      false,
+      "Seat (id)"
+    ],
+    [
+      "actor.state.uec_balance",
+      "aUEC balance",
+      "You",
+      "number",
+      false,
+      "Balance"
+    ],
+    [
+      "actor.state.location.jurisdiction.display_name",
+      "Jurisdiction",
+      "Location",
+      "text",
+      false,
+      "Jurisdiction"
+    ],
+    [
+      "actor.state.location.jurisdiction.id",
+      "Jurisdiction (id)",
+      "Location",
+      "text",
+      false,
+      "Jurisdiction (id)"
+    ],
+    [
+      "actor.state.location.armistice_zone",
+      "Armistice zone",
+      "Location",
+      "bool",
+      false,
+      "Armistice"
+    ],
+    [
+      "actor.state.tracked_contract.details.title",
+      "Contract",
+      "Contract",
+      "text",
+      false,
+      "Contract"
+    ],
+    [
+      "actor.state.tracked_contract.details.contract_id",
+      "Contract (id)",
+      "Contract",
+      "text",
+      false,
+      "Contract (id)"
+    ],
+    [
+      "actor.state.tracked_contract.details.giver_name",
+      "Contract giver",
+      "Contract",
+      "text",
+      false,
+      "Contract giver"
+    ],
+    [
+      "actor.state.tracked_contract.details.current_objective.text",
+      "Objective",
+      "Contract",
+      "text",
+      false,
+      "Objective"
+    ],
+    [
+      "actor.state.tracked_contract.details.objectives_completed",
+      "Objectives done",
+      "Contract",
+      "number",
+      false,
+      "Objectives done"
+    ],
+    [
+      "actor.state.tracked_contract.details.objectives_total",
+      "Objectives",
+      "Contract",
+      "number",
+      false,
+      "Objectives"
+    ],
+    [
+      "actor.state.tracked_contract.details.ends_at_unix_ms",
+      "Contract ends",
+      "Contract",
+      "number",
+      false,
+      "Contract ends"
+    ],
+    [
+      "actor.state.tracked_contract.revision",
+      "Contract revision",
+      "Contract",
+      "number",
+      false,
+      "Contract revision"
+    ],
+    [
+      "game.state",
+      "Game state",
+      "Game",
+      "enum",
+      false,
+      "Game state"
+    ],
+    [
+      "game.menu_open",
+      "Menu open",
+      "Game",
+      "bool",
+      false,
+      "Menu open"
+    ],
+    [
+      "game.game_mode",
+      "Game mode",
+      "Game",
+      "text",
+      false,
+      "Game mode"
+    ],
+    [
+      "game.debug.fps",
+      "FPS",
+      "Performance",
+      "number",
+      false,
+      "FPS"
+    ],
+    [
+      "game.debug.frame_time_ms",
+      "Frame time",
+      "Performance",
+      "number",
+      false,
+      "Frame time"
+    ],
+    [
+      "game.debug.gpu_ms",
+      "GPU time",
+      "Performance",
+      "number",
+      false,
+      "GPU time"
+    ],
+    [
+      "game.debug.main_thread_ms",
+      "Main thread time",
+      "Performance",
+      "number",
+      false,
+      "Main thread time"
+    ],
+    [
+      "game.debug.render_thread_ms",
+      "Render thread time",
+      "Performance",
+      "number",
+      false,
+      "Render thread time"
+    ],
+    [
+      "game.debug.vram.budget_mb",
+      "Video memory budget",
+      "Performance",
+      "number",
+      false,
+      "Video memory budget"
+    ],
+    [
+      "game.debug.vram.used_mb",
+      "Video memory used",
+      "Performance",
+      "number",
+      false,
+      "Video memory used"
+    ],
+    [
+      "game.debug.network.bits_per_second_in",
+      "Network in",
+      "Performance",
+      "number",
+      false,
+      "Network in"
+    ],
+    [
+      "game.debug.network.bits_per_second_out",
+      "Network out",
+      "Performance",
+      "number",
+      false,
+      "Network out"
+    ],
+    [
+      "game.debug.network.packet_loss_percent",
+      "Packet loss",
+      "Performance",
+      "number",
+      true,
+      "Packet loss"
+    ],
+    [
+      "game.debug.network.ping_ms",
+      "Ping",
+      "Performance",
+      "number",
+      false,
+      "Ping"
+    ],
+    [
+      "game.debug.server.fps",
+      "Server FPS",
+      "Performance",
+      "number",
+      false,
+      "Server FPS"
+    ],
+    [
+      "game.debug.server.max_frame_time_ms",
+      "Server frame time (max)",
+      "Performance",
+      "number",
+      false,
+      "Server frame time (max)"
+    ],
+    [
+      "game.debug.server.min_frame_time_ms",
+      "Server frame time (min)",
+      "Performance",
+      "number",
+      false,
+      "Server frame time (min)"
+    ],
+    [
+      "game.debug.server.hitch_count",
+      "Server hitches",
+      "Performance",
+      "number",
+      false,
+      "Server hitches"
+    ],
+    [
+      "game.debug.shard_name",
+      "Shard",
+      "Performance",
+      "text",
+      false,
+      "Shard"
+    ],
+    [
+      "game.debug.shard_id",
+      "Shard (id)",
+      "Performance",
+      "text",
+      false,
+      "Shard (id)"
+    ],
+    [
+      "game.debug.universe_time_unix_ms",
+      "Universe time",
+      "Performance",
+      "number",
+      false,
+      "Universe time"
+    ],
+    [
+      "turret.light_amplification",
+      "Light amplification",
+      "Turret",
+      "bool",
+      false,
+      "Turret light amp."
+    ],
+    [
+      "vehicle.state.master_mode.mode",
+      "Master mode",
+      "Ship",
+      "enum",
+      false,
+      "Master mode"
+    ],
+    [
+      "vehicle.state.shields.level",
+      "Shields",
+      "Ship",
+      "number",
+      true,
+      "Shields"
+    ],
+    [
+      "vehicle.state.health",
+      "Hull",
+      "Ship",
+      "number",
+      true,
+      "Hull"
+    ],
+    [
+      "vehicle.state.lights_enabled",
+      "Lights",
+      "Ship",
+      "bool",
+      false,
+      "Lights"
+    ],
+    [
+      "vehicle.state.master_mode.spooled",
+      "Quantum spooled",
+      "Ship",
+      "bool",
+      false,
+      "Quantum"
+    ],
+    [
+      "vehicle.state.name",
+      "Ship (id)",
+      "Ship",
+      "text",
+      false,
+      "Ship (id)"
+    ],
+    [
+      "vehicle.state.manufacturer",
+      "Ship maker",
+      "Ship",
+      "text",
+      false,
+      "Ship maker"
+    ],
+    [
+      "vehicle.state.class_name",
+      "Ship model",
+      "Ship",
+      "text",
+      false,
+      "Ship model"
+    ],
+    [
+      "vehicle.state.type",
+      "Vehicle type",
+      "Ship",
+      "enum",
+      false,
+      "Vehicle type"
+    ],
+    [
+      "vehicle.state.annunciators.cool",
+      "COOL (coolers)",
+      "Warning lights",
+      "enum",
+      false,
+      "Cooling"
+    ],
+    [
+      "vehicle.state.annunciators.hit",
+      "HIT",
+      "Warning lights",
+      "enum",
+      false,
+      "HIT"
+    ],
+    [
+      "vehicle.state.annunciators.misl",
+      "MISL (missile)",
+      "Warning lights",
+      "enum",
+      false,
+      "MISL (missile)"
+    ],
+    [
+      "vehicle.state.annunciators.prox",
+      "PROX (proximity)",
+      "Warning lights",
+      "enum",
+      false,
+      "PROX (proximity)"
+    ],
+    [
+      "vehicle.state.annunciators.pwr",
+      "PWR (power)",
+      "Warning lights",
+      "enum",
+      false,
+      "Power"
+    ],
+    [
+      "vehicle.state.annunciators.qdrv",
+      "QDRV (quantum drive)",
+      "Warning lights",
+      "enum",
+      false,
+      "QDRV (quantum drive)"
+    ],
+    [
+      "vehicle.state.annunciators.radr",
+      "RADR (radar)",
+      "Warning lights",
+      "enum",
+      false,
+      "RADR (radar)"
+    ],
+    [
+      "vehicle.state.annunciators.shld",
+      "SHLD (shields)",
+      "Warning lights",
+      "enum",
+      false,
+      "SHLD (shields)"
+    ],
+    [
+      "vehicle.state.annunciators.thr",
+      "THR (thrusters)",
+      "Warning lights",
+      "enum",
+      false,
+      "THR (thrusters)"
+    ],
+    [
+      "vehicle.state.annunciators.wpn",
+      "WPN (weapons)",
+      "Warning lights",
+      "enum",
+      false,
+      "WPN (weapons)"
+    ],
+    [
+      "vehicle.state.doors.lock_state",
+      "Doors locked",
+      "Doors",
+      "enum",
+      false,
+      "Locks"
+    ],
+    [
+      "vehicle.state.doors.open_state",
+      "Doors open",
+      "Doors",
+      "enum",
+      false,
+      "Doors open"
+    ],
+    [
+      "vehicle.state.flight.state.gear",
+      "Landing gear",
+      "Flight",
+      "enum",
+      false,
+      "Gear"
+    ],
+    [
+      "vehicle.state.flight.instruments.atmospheric_density",
+      "Air density",
+      "Flight",
+      "number",
+      false,
+      "Air density"
+    ],
+    [
+      "vehicle.state.flight.instruments.altitude",
+      "Altitude",
+      "Flight",
+      "number",
+      false,
+      "Altitude"
+    ],
+    [
+      "vehicle.state.flight.instruments.radar_altitude",
+      "Altitude above ground",
+      "Flight",
+      "number",
+      false,
+      "Altitude above ground"
+    ],
+    [
+      "vehicle.state.flight.instruments.boost.engaged",
+      "Boost",
+      "Flight",
+      "bool",
+      false,
+      "Boost"
+    ],
+    [
+      "vehicle.state.flight.instruments.boost.critical",
+      "Boost critical",
+      "Flight",
+      "bool",
+      false,
+      "Boost critical"
+    ],
+    [
+      "vehicle.state.flight.instruments.boost.output",
+      "Boost output",
+      "Flight",
+      "number",
+      true,
+      "Boost output"
+    ],
+    [
+      "vehicle.state.flight.instruments.boost.reserves",
+      "Boost reserve",
+      "Flight",
+      "number",
+      true,
+      "Boost"
+    ],
+    [
+      "vehicle.state.flight.instruments.g_meter.current",
+      "G-force",
+      "Flight",
+      "number",
+      true,
+      "G-force"
+    ],
+    [
+      "vehicle.state.flight.instruments.g_meter.max",
+      "G-force (peak)",
+      "Flight",
+      "number",
+      false,
+      "G-force (peak)"
+    ],
+    [
+      "vehicle.state.flight.instruments.heading",
+      "Heading",
+      "Flight",
+      "number",
+      false,
+      "Heading"
+    ],
+    [
+      "vehicle.state.flight.instruments.hydrogen_fuel",
+      "Hydrogen fuel",
+      "Flight",
+      "number",
+      true,
+      "Fuel"
+    ],
+    [
+      "vehicle.state.flight.state.is_landed",
+      "Landed",
+      "Flight",
+      "bool",
+      false,
+      "Landed"
+    ],
+    [
+      "vehicle.state.flight.instruments.quantum_fuel",
+      "Quantum fuel",
+      "Flight",
+      "number",
+      true,
+      "Quantum"
+    ],
+    [
+      "vehicle.state.flight.instruments.speed",
+      "Speed",
+      "Flight",
+      "number",
+      false,
+      "Speed"
+    ],
+    [
+      "vehicle.state.flight.state.transformation",
+      "Transformation",
+      "Flight",
+      "enum",
+      false,
+      "Transform"
+    ],
+    [
+      "vehicle.state.flight.state.vtol",
+      "VTOL",
+      "Flight",
+      "enum",
+      false,
+      "VTOL"
+    ],
+    [
+      "vehicle.state.flight.instruments.vertical_speed_indicator",
+      "Vertical speed",
+      "Flight",
+      "number",
+      false,
+      "Vert"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_g_safe_disabled_by_boost",
+      "Boost overrides G-safe",
+      "Flight assists",
+      "bool",
+      false,
+      "Boost overrides G-safe"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_command_behaviour.enabled",
+      "Comstab",
+      "Flight assists",
+      "bool",
+      false,
+      "Comstab"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_command_behaviour.active",
+      "Comstab (active)",
+      "Flight assists",
+      "bool",
+      false,
+      "Comstab (active)"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_coupled.enabled",
+      "Coupled",
+      "Flight assists",
+      "bool",
+      false,
+      "Coupled"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_coupled.active",
+      "Coupled (active)",
+      "Flight assists",
+      "bool",
+      false,
+      "Coupled (active)"
+    ],
+    [
+      "vehicle.state.flight.settings.course_prediction",
+      "Course prediction",
+      "Flight assists",
+      "bool",
+      false,
+      "Course prediction"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_cruise_mode.enabled",
+      "Cruise control",
+      "Flight assists",
+      "bool",
+      false,
+      "Cruise"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_cruise_mode.active",
+      "Cruise control (active)",
+      "Flight assists",
+      "bool",
+      false,
+      "Cruise control (active)"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_esp.enabled",
+      "ESP",
+      "Flight assists",
+      "bool",
+      false,
+      "ESP"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_esp.active",
+      "ESP (active)",
+      "Flight assists",
+      "bool",
+      false,
+      "ESP (active)"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_g_safe.enabled",
+      "G-safe",
+      "Flight assists",
+      "bool",
+      false,
+      "G-safe"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_g_safe.active",
+      "G-safe (active)",
+      "Flight assists",
+      "bool",
+      false,
+      "G-safe (active)"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_gravity_compensation.enabled",
+      "Gravity compensation",
+      "Flight assists",
+      "bool",
+      false,
+      "Gravity comp."
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_gravity_compensation.active",
+      "Gravity compensation (active)",
+      "Flight assists",
+      "bool",
+      false,
+      "Gravity compensation (active)"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_core.enabled",
+      "IFCS",
+      "Flight assists",
+      "bool",
+      false,
+      "IFCS"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_core.active",
+      "IFCS (active)",
+      "Flight assists",
+      "bool",
+      false,
+      "IFCS (active)"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_proximity_assist_landing.enabled",
+      "Landing proximity assist",
+      "Flight assists",
+      "bool",
+      false,
+      "Landing assist"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_proximity_assist_landing.active",
+      "Landing proximity assist (active)",
+      "Flight assists",
+      "bool",
+      false,
+      "Landing proximity assist (active)"
+    ],
+    [
+      "vehicle.state.flight.settings.flight_light_amplification",
+      "Light amplification",
+      "Flight assists",
+      "bool",
+      false,
+      "Light amplification"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_proximity_assist.enabled",
+      "Proximity assist",
+      "Flight assists",
+      "bool",
+      false,
+      "Proximity"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_proximity_assist.active",
+      "Proximity assist (active)",
+      "Flight assists",
+      "bool",
+      false,
+      "Proximity assist (active)"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_spacebreak_enables_boost",
+      "Spacebrake boosts",
+      "Flight assists",
+      "bool",
+      false,
+      "Spacebrake boosts"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_speed_limiter.enabled",
+      "Speed limiter",
+      "Flight assists",
+      "bool",
+      false,
+      "Limiter"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_speed_limiter.active",
+      "Speed limiter (active)",
+      "Flight assists",
+      "bool",
+      false,
+      "Speed limiter (active)"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_stability.enabled",
+      "Stability",
+      "Flight assists",
+      "bool",
+      false,
+      "Stability"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_stability.active",
+      "Stability (active)",
+      "Flight assists",
+      "bool",
+      false,
+      "Stability (active)"
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_wind_compensation.enabled",
+      "Wind compensation",
+      "Flight assists",
+      "bool",
+      false,
+      "Wind comp."
+    ],
+    [
+      "vehicle.state.flight.settings.ifcs_wind_compensation.active",
+      "Wind compensation (active)",
+      "Flight assists",
+      "bool",
+      false,
+      "Wind compensation (active)"
+    ],
+    [
+      "vehicle.state.power.coolers",
+      "Coolers",
+      "Power",
+      "bool",
+      false,
+      "Coolers"
+    ],
+    [
+      "vehicle.state.power.engines",
+      "Engines",
+      "Power",
+      "bool",
+      false,
+      "Engines"
+    ],
+    [
+      "vehicle.state.power.gravity_generators",
+      "Gravity generators",
+      "Power",
+      "bool",
+      false,
+      "Gravity"
+    ],
+    [
+      "vehicle.state.power.life_support",
+      "Life support",
+      "Power",
+      "bool",
+      false,
+      "Life"
+    ],
+    [
+      "vehicle.state.power.powerplants",
+      "Power plants",
+      "Power",
+      "bool",
+      false,
+      "Plant"
+    ],
+    [
+      "vehicle.state.power.sensors",
+      "Sensors",
+      "Power",
+      "bool",
+      false,
+      "Sensors"
+    ],
+    [
+      "vehicle.state.power.shield_emitters",
+      "Shield emitters",
+      "Power",
+      "bool",
+      false,
+      "Emitters"
+    ],
+    [
+      "vehicle.state.power.shield_generators",
+      "Shield generators",
+      "Power",
+      "bool",
+      false,
+      "Shields"
+    ],
+    [
+      "vehicle.state.power.weapons",
+      "Weapons power",
+      "Power",
+      "bool",
+      false,
+      "Weapons"
+    ],
+    [
+      "vehicle.state.quantum_travel.state",
+      "Quantum travel",
+      "Quantum travel",
+      "enum",
+      false,
+      "Quantum travel"
+    ],
+    [
+      "vehicle.state.quantum_travel.spool_ratio",
+      "Quantum spool",
+      "Quantum travel",
+      "number",
+      true,
+      "Spool"
+    ],
+    [
+      "vehicle.state.quantum_travel.calibration_ratio",
+      "Quantum calibration",
+      "Quantum travel",
+      "number",
+      true,
+      "Calibration"
+    ],
+    [
+      "vehicle.state.quantum_travel.destination.display_name",
+      "Quantum destination",
+      "Quantum travel",
+      "text",
+      false,
+      "Quantum destination"
+    ],
+    [
+      "vehicle.state.quantum_travel.destination.id",
+      "Quantum destination (id)",
+      "Quantum travel",
+      "text",
+      false,
+      "Quantum destination (id)"
+    ],
+    [
+      "vehicle.state.quantum_travel.eta_seconds",
+      "Quantum ETA",
+      "Quantum travel",
+      "number",
+      false,
+      "Quantum ETA"
+    ],
+    [
+      "vehicle.state.quantum_travel.remaining_distance_m",
+      "Quantum distance left",
+      "Quantum travel",
+      "number",
+      false,
+      "Quantum distance left"
+    ],
+    [
+      "weapons.settings.gimbals_locked",
+      "Gimbals locked",
+      "Weapons",
+      "bool",
+      false,
+      "Gimbals"
+    ],
+    [
+      "weapons.settings.precision_lines",
+      "Precision lines",
+      "Weapons",
+      "bool",
+      false,
+      "Precision lines"
+    ],
+    [
+      "weapons.settings.staggered_fire",
+      "Staggered fire",
+      "Weapons",
+      "bool",
+      false,
+      "Staggered fire"
+    ],
+    [
+      "weapons.preset_name",
+      "Weapon preset",
+      "Weapons",
+      "text",
+      false,
+      "Preset"
+    ],
+    [
+      "weapons.preset_index",
+      "Weapon preset number",
+      "Weapons",
+      "number",
+      false,
+      "Preset no."
+    ],
+    [
+      "force_feedback.angular.x.damping",
+      "Angular X damping",
+      "Force feedback",
+      "number",
+      false,
+      "Angular X damping"
+    ],
+    [
+      "force_feedback.angular.x.resistance",
+      "Angular X resistance",
+      "Force feedback",
+      "number",
+      true,
+      "Angular X resistance"
+    ],
+    [
+      "force_feedback.angular.y.damping",
+      "Angular Y damping",
+      "Force feedback",
+      "number",
+      false,
+      "Angular Y damping"
+    ],
+    [
+      "force_feedback.angular.y.resistance",
+      "Angular Y resistance",
+      "Force feedback",
+      "number",
+      true,
+      "Angular Y resistance"
+    ],
+    [
+      "force_feedback.angular.z.damping",
+      "Angular Z damping",
+      "Force feedback",
+      "number",
+      false,
+      "Angular Z damping"
+    ],
+    [
+      "force_feedback.angular.z.resistance",
+      "Angular Z resistance",
+      "Force feedback",
+      "number",
+      true,
+      "Angular Z resistance"
+    ],
+    [
+      "force_feedback.linear.x.damping",
+      "Linear X damping",
+      "Force feedback",
+      "number",
+      false,
+      "Linear X damping"
+    ],
+    [
+      "force_feedback.linear.x.resistance",
+      "Linear X resistance",
+      "Force feedback",
+      "number",
+      true,
+      "Linear X resistance"
+    ],
+    [
+      "force_feedback.linear.y.damping",
+      "Linear Y damping",
+      "Force feedback",
+      "number",
+      false,
+      "Linear Y damping"
+    ],
+    [
+      "force_feedback.linear.y.resistance",
+      "Linear Y resistance",
+      "Force feedback",
+      "number",
+      true,
+      "Linear Y resistance"
+    ],
+    [
+      "force_feedback.linear.z.damping",
+      "Linear Z damping",
+      "Force feedback",
+      "number",
+      false,
+      "Linear Z damping"
+    ],
+    [
+      "force_feedback.linear.z.resistance",
+      "Linear Z resistance",
+      "Force feedback",
+      "number",
+      true,
+      "Linear Z resistance"
+    ],
+    [
+      "force_feedback.gunfire",
+      "Recoil",
+      "Force feedback",
+      "number",
+      true,
+      "Recoil"
+    ],
+    [
+      "force_feedback.stick_shaker",
+      "Stick shaker",
+      "Force feedback",
+      "number",
+      true,
+      "Stick shaker"
+    ],
+    [
+      "vmfd.can.seated",
+      "Seated",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Seated"
+    ],
+    [
+      "vmfd.can.flight",
+      "Can use flight",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use flight"
+    ],
+    [
+      "vmfd.can.landing_gear",
+      "Can use landing gear",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use landing gear"
+    ],
+    [
+      "vmfd.can.quantum",
+      "Can use quantum drive",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use quantum drive"
+    ],
+    [
+      "vmfd.can.guns",
+      "Can use guns",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use guns"
+    ],
+    [
+      "vmfd.can.missiles",
+      "Can use missiles",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use missiles"
+    ],
+    [
+      "vmfd.can.scanning",
+      "Can use scanning",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use scanning"
+    ],
+    [
+      "vmfd.can.mining",
+      "Can use mining",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use mining"
+    ],
+    [
+      "vmfd.can.salvage",
+      "Can use salvage",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use salvage"
+    ],
+    [
+      "vmfd.can.refuel",
+      "Can use refueling",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use refueling"
+    ],
+    [
+      "vmfd.can.turret",
+      "Can use turret",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use turret"
+    ],
+    [
+      "vmfd.can.remote_turret",
+      "Can use remote turrets",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use remote turrets"
+    ],
+    [
+      "vmfd.can.tractor",
+      "Can use tractor beam",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use tractor beam"
+    ],
+    [
+      "vmfd.can.power",
+      "Can use power",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use power"
+    ],
+    [
+      "vmfd.can.shields",
+      "Can use shields",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use shields"
+    ],
+    [
+      "vmfd.can.coolers",
+      "Can use coolers",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use coolers"
+    ],
+    [
+      "vmfd.can.lights",
+      "Can use lights",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use lights"
+    ],
+    [
+      "vmfd.can.doors",
+      "Can use doors",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use doors"
+    ],
+    [
+      "vmfd.can.comms",
+      "Can use comms",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use comms"
+    ],
+    [
+      "vmfd.can.self_destruct",
+      "Can use self-destruct",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use self-destruct"
+    ],
+    [
+      "vmfd.can.eject",
+      "Can use ejection seat",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use ejection seat"
+    ],
+    [
+      "vmfd.can.emotes",
+      "Can use emotes",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use emotes"
+    ],
+    [
+      "vmfd.can.inventory",
+      "Can use inventory",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Can use inventory"
+    ],
+    [
+      "vmfd.sees.flight",
+      "Sees flight",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees flight"
+    ],
+    [
+      "vmfd.sees.landing_gear",
+      "Sees landing gear",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees landing gear"
+    ],
+    [
+      "vmfd.sees.quantum",
+      "Sees quantum drive",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees quantum drive"
+    ],
+    [
+      "vmfd.sees.guns",
+      "Sees guns",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees guns"
+    ],
+    [
+      "vmfd.sees.missiles",
+      "Sees missiles",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees missiles"
+    ],
+    [
+      "vmfd.sees.scanning",
+      "Sees scanning",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees scanning"
+    ],
+    [
+      "vmfd.sees.mining",
+      "Sees mining",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees mining"
+    ],
+    [
+      "vmfd.sees.salvage",
+      "Sees salvage",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees salvage"
+    ],
+    [
+      "vmfd.sees.refuel",
+      "Sees refueling",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees refueling"
+    ],
+    [
+      "vmfd.sees.turret",
+      "Sees turret",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees turret"
+    ],
+    [
+      "vmfd.sees.remote_turret",
+      "Sees remote turrets",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees remote turrets"
+    ],
+    [
+      "vmfd.sees.tractor",
+      "Sees tractor beam",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees tractor beam"
+    ],
+    [
+      "vmfd.sees.power",
+      "Sees power",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees power"
+    ],
+    [
+      "vmfd.sees.shields",
+      "Sees shields",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees shields"
+    ],
+    [
+      "vmfd.sees.coolers",
+      "Sees coolers",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees coolers"
+    ],
+    [
+      "vmfd.sees.lights",
+      "Sees lights",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees lights"
+    ],
+    [
+      "vmfd.sees.doors",
+      "Sees doors",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees doors"
+    ],
+    [
+      "vmfd.sees.comms",
+      "Sees comms",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees comms"
+    ],
+    [
+      "vmfd.sees.self_destruct",
+      "Sees self-destruct",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees self-destruct"
+    ],
+    [
+      "vmfd.sees.eject",
+      "Sees ejection seat",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees ejection seat"
+    ],
+    [
+      "vmfd.sees.emotes",
+      "Sees emotes",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees emotes"
+    ],
+    [
+      "vmfd.sees.inventory",
+      "Sees inventory",
+      "VerseMFD · Seat sees",
+      "bool",
+      false,
+      "Sees inventory"
+    ],
+    [
+      "vmfd.seat.known",
+      "Seat known",
+      "VerseMFD · Seat can use",
+      "bool",
+      false,
+      "Seat known"
+    ],
+    [
+      "vmfd.seat.class",
+      "Seat name",
+      "VerseMFD · Seat can use",
+      "text",
+      false,
+      "Seat name"
+    ],
+    [
+      "vmfd.contracts.shown.title",
+      "Contract shown",
+      "VerseMFD · Contract",
+      "text",
+      false,
+      "Contract shown"
+    ],
+    [
+      "vmfd.contracts.shown.giver_name",
+      "Contract shown · giver",
+      "VerseMFD · Contract",
+      "text",
+      false,
+      "Contract shown · giver"
+    ],
+    [
+      "vmfd.contracts.shown.current_objective.text",
+      "Contract shown · objective",
+      "VerseMFD · Contract",
+      "text",
+      false,
+      "Contract shown · objective"
+    ],
+    [
+      "vmfd.contracts.shown.objectives_completed",
+      "Contract shown · objectives done",
+      "VerseMFD · Contract",
+      "number",
+      false,
+      "Contract shown · objectives done"
+    ],
+    [
+      "vmfd.contracts.shown.objectives_total",
+      "Contract shown · objectives",
+      "VerseMFD · Contract",
+      "number",
+      false,
+      "Contract shown · objectives"
+    ],
+    [
+      "vmfd.contracts.shown.ends_at_unix_ms",
+      "Contract shown · ends",
+      "VerseMFD · Contract",
+      "number",
+      false,
+      "Contract shown · ends"
+    ],
+    [
+      "vmfd.contracts.shown.tracked",
+      "Contract shown is tracked",
+      "VerseMFD · Contract",
+      "bool",
+      false,
+      "Contract shown is tracked"
+    ],
+    [
+      "vmfd.contracts.count",
+      "Contracts this session",
+      "VerseMFD · Contract",
+      "number",
+      false,
+      "Contracts this session"
+    ],
+    [
+      "vmfd.pc.cpu_percent",
+      "CPU load",
+      "VerseMFD · This PC",
+      "number",
+      true,
+      "CPU load"
+    ],
+    [
+      "vmfd.pc.gpu_percent",
+      "GPU load",
+      "VerseMFD · This PC",
+      "number",
+      true,
+      "GPU load"
+    ],
+    [
+      "vmfd.pc.ram_percent",
+      "PC · RAM used",
+      "VerseMFD · This PC",
+      "number",
+      true,
+      "RAM used"
+    ],
+    [
+      "vmfd.pc.vram_percent",
+      "PC · VRAM used",
+      "VerseMFD · This PC",
+      "number",
+      true,
+      "VRAM used"
+    ],
+    [
+      "vmfd.pc.ram_used_gb",
+      "PC · RAM used",
+      "VerseMFD · This PC",
+      "number",
+      false,
+      "RAM used"
+    ],
+    [
+      "vmfd.pc.vram_used_gb",
+      "PC · VRAM used",
+      "VerseMFD · This PC",
+      "number",
+      false,
+      "VRAM used"
+    ],
+    [
+      "vmfd.pc.ram_total_gb",
+      "RAM",
+      "VerseMFD · This PC",
+      "number",
+      false,
+      "RAM"
+    ],
+    [
+      "vmfd.pc.vram_total_gb",
+      "VRAM",
+      "VerseMFD · This PC",
+      "number",
+      false,
+      "VRAM"
+    ]
+  ],
+  "icons": [
+    "activity",
+    "anchor",
+    "arrow-down-to-line",
+    "arrow-up-down",
+    "atom",
+    "battery",
+    "battery-charging",
+    "battery-low",
+    "bell",
+    "bomb",
+    "box",
+    "calendar",
+    "car",
+    "check",
+    "chevron-down",
+    "chevron-left",
+    "chevron-right",
+    "chevron-up",
+    "circle",
+    "circle-alert",
+    "circle-check",
+    "circle-dot",
+    "circle-power",
+    "clock",
+    "cog",
+    "compass",
+    "cpu",
+    "crosshair",
+    "disc",
+    "door-closed",
+    "door-open",
+    "droplet",
+    "droplets",
+    "eye",
+    "eye-off",
+    "fan",
+    "flag",
+    "flame",
+    "fuel",
+    "gamepad-2",
+    "gauge",
+    "goal",
+    "hand",
+    "heart",
+    "heart-pulse",
+    "hexagon",
+    "history",
+    "hourglass",
+    "info",
+    "keyboard",
+    "landmark",
+    "layers",
+    "leaf",
+    "lightbulb",
+    "lightbulb-off",
+    "link",
+    "link-2",
+    "lock",
+    "lock-open",
+    "locate",
+    "map",
+    "map-pin",
+    "message-circle",
+    "monitor",
+    "moon",
+    "mountain",
+    "mouse",
+    "move-vertical",
+    "navigation",
+    "octagon-alert",
+    "orbit",
+    "package",
+    "plane",
+    "plane-landing",
+    "plane-takeoff",
+    "plug",
+    "plus",
+    "power",
+    "radar",
+    "radio",
+    "rocket",
+    "route",
+    "satellite",
+    "scan",
+    "shield",
+    "shield-alert",
+    "shield-check",
+    "shield-off",
+    "signal",
+    "siren",
+    "skull",
+    "sliders-horizontal",
+    "snowflake",
+    "sparkles",
+    "square",
+    "star",
+    "sun",
+    "sword",
+    "swords",
+    "target",
+    "thermometer",
+    "thermometer-snowflake",
+    "timer",
+    "triangle-alert",
+    "user",
+    "users",
+    "person-standing",
+    "house",
+    "ship",
+    "crown",
+    "shirt",
+    "book-open",
+    "briefcase",
+    "coins",
+    "gem",
+    "pickaxe",
+    "trophy",
+    "utensils",
+    "wallet",
+    "waves",
+    "wifi",
+    "wind",
+    "wrench",
+    "x",
+    "zap",
+    "zap-off"
+  ],
+  "themes": [
+    [
+      "default:dark",
+      "Default (dark)"
+    ],
+    [
+      "default:light",
+      "Default (light)"
+    ],
+    [
+      "bridge",
+      "Bridge"
+    ],
+    [
+      "cockpit",
+      "Cockpit"
+    ],
+    [
+      "frost:dark",
+      "Frost (dark)"
+    ],
+    [
+      "frost:light",
+      "Frost (light)"
+    ],
+    [
+      "mono:light",
+      "Mono (light)"
+    ],
+    [
+      "mono:dark",
+      "Mono (dark)"
+    ],
+    [
+      "neumorph:light",
+      "Neumorph (light)"
+    ],
+    [
+      "neumorph:dark",
+      "Neumorph (dark)"
+    ],
+    [
+      "stealth",
+      "Stealth"
+    ],
+    [
+      "steam",
+      "Steam"
+    ]
+  ]
+}

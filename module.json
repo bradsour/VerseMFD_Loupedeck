@@ -1,0 +1,89 @@
+{
+  "id": "loupedeck",
+  "name": "Loupedeck",
+  "version": "0.1.0",
+  "icon": "icon.svg",
+  "author": "bradsour",
+  "author_url": "https://github.com/bradsour",
+  "license": "MIT",
+  "website": "https://github.com/bradsour/VerseMFD_Loupedeck",
+  "description": "Live Star Citizen keys and dials for Loupedeck CT, Live, Live S, and Razer Stream Controller (X), drawn in a VerseMFD theme with telemetry-driven dynamic state icons and 14-state Auto Follow pages. Not made or endorsed by Logitech, Loupedeck, or Razer; trademarks belong to their respective owners.",
+  "credits": [
+    {
+      "name": "Material Design Icons",
+      "by": "Pictogrammers",
+      "url": "https://pictogrammers.com/library/mdi/",
+      "license": "Apache-2.0",
+      "what": "Curated ship, flight, and status SVG icons bundled in icons-bundle.json"
+    },
+    {
+      "name": "Font Awesome Free",
+      "by": "Fonticons, Inc.",
+      "url": "https://fontawesome.com/",
+      "license": "CC-BY-4.0",
+      "what": "Curated power, link, and helmet SVG icons bundled in icons-bundle.json"
+    },
+    {
+      "name": "VerseMFD Stream Deck module",
+      "by": "VerseGuide",
+      "url": "https://gitlab.com/verseguide/VerseMFD",
+      "license": "MIT",
+      "what": "Base module link, renderer, and action dispatch architecture"
+    }
+  ],
+  "api": 1,
+  "os": [
+    "windows"
+  ],
+  "run": {
+    "script": "main.js"
+  },
+  "permissions": {
+    "link": true,
+    "draw": true,
+    "telemetry": true,
+    "actions": true,
+    "keys": true
+  },
+  "settings": [
+    {
+      "key": "theme",
+      "type": "choice",
+      "label": "Theme for all keys and dials",
+      "hint": "Used by controls with no theme override.",
+      "options": [
+        [
+          "default",
+          "Default"
+        ]
+      ],
+      "default": "default"
+    },
+    {
+      "key": "dynamicIcons",
+      "type": "choice",
+      "label": "Automatic action icons",
+      "hint": "Applies bundled icons to action buttons set to Auto, swapping icons live with ship telemetry (landing gear, lights, doors, power, flight assists). Telemetry-only tiles are left uncluttered.",
+      "options": [
+        [
+          "on",
+          "Dynamic + static (recommended)"
+        ],
+        [
+          "static",
+          "Static only"
+        ],
+        [
+          "off",
+          "Off (VerseMFD default)"
+        ]
+      ],
+      "default": "on"
+    },
+    {
+      "type": "note",
+      "label": "How to set it up",
+      "text": "1. Open this module's folder and double-click VerseMFDLoupedeck.lplug4 to install the Loupedeck companion plugin.\n2. In Loupedeck, enable VerseMFD in Hide and show plugins, or import your device's 16-page Auto Follow .lp5 profile from the profiles/ folder (CT, Live, Live S, Razer Stream Controller, or Stream Controller X).\n3. Push Dial 2 (or Square 1 on CT / bottom-right key on Stream Controller X) at any time to toggle Auto Follow vs. Manual mode. Keep VerseMFD running."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+type: plugin4
+name: VerseMFDLoupedeck
+displayName: VerseMFD
+version: 0.1.0
+author: bradsour
+copyright: Copyright 2026 bradsour
+description: Live Star Citizen telemetry and game actions through VerseMFD.
+license: MIT
+licenseUrl: https://opensource.org/licenses/MIT
+supportedDevices:
+  - LoupedeckCtFamily
+pluginFileName: VerseMFDLoupedeckPlugin.dll
+pluginFolderWin: win
+minimumLoupedeckVersion: 6.4
